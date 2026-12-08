@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Reservin — Booking Lapangan Jadi Gampang</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Oswald:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!--
+      Snap.js dari Midtrans -- ini yang memunculkan popup pembayaran.
+      Saat production (MIDTRANS_IS_PRODUCTION=true di backend), ganti URL src di bawah
+      dari "app.sandbox.midtrans.com" menjadi "app.midtrans.com".
+      data-client-key diambil otomatis dari VITE_MIDTRANS_CLIENT_KEY di file .env kamu.
+    -->
+    <script
+      type="text/javascript"
+      src="https://app.sandbox.midtrans.com/snap/snap.js"
+      data-client-key="%VITE_MIDTRANS_CLIENT_KEY%"
+    ></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "project-reservin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Unified Reservin full-stack project (Express backend + React Vite frontend)",
+  "scripts": {
+    "dev": "node dev.js",
+    "dev:backend": "npm --prefix reservin-backend run dev",
+    "dev:frontend": "npm --prefix reservin-frontend run dev",
+    "build": "npm --prefix reservin-frontend run build",
+    "start": "npm --prefix reservin-backend start",
+    "install:all": "npm --prefix reservin-backend install && npm --prefix reservin-frontend install"
+  }
+}
