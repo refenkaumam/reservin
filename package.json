@@ -9,6 +9,6 @@
     "dev:frontend": "npm --prefix reservin-frontend run dev",
     "build": "npm --prefix reservin-frontend run build",
     "start": "npm --prefix reservin-backend start",
-    "install:all": "npm --prefix reservin-backend install && npm --prefix reservin-frontend install"
+    "install:all": "npm --prefix reservin-backend install && npm --prefix reservin-frontend install --include=dev"
   }
 }
