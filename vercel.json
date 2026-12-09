@@ -1,9 +1,24 @@
 {
-  "version": 2,
-  "buildCommand": "npm --prefix reservin-frontend install --include=dev && npm --prefix reservin-frontend run build",
-  "outputDirectory": "reservin-frontend/dist",
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "reservin-backend": {
+      "root": "reservin-backend",
+      "framework": "express",
+      "entrypoint": "src/app.js"
+    },
+    "reservin-frontend": {
+      "root": "reservin-frontend",
+      "framework": "vite"
+    }
+  },
   "rewrites": [
-    { "source": "/api/(.*)", "destination": "/api" },
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/api/(.*)",
+      "destination": { "service": "reservin-backend" }
+    },
+    {
+      "source": "/(.*)",
+      "destination": { "service": "reservin-frontend" }
+    }
   ]
 }
